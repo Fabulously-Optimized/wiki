@@ -3,6 +3,7 @@
 * [Welcome to wiki!](README.md)
 * [Disclaimers](disclaimers.md)
 * [Tutorial](tutorial.md)
+* [Included mods](included-mods.md)
 * [How to install](install-instructions/README.md)
   * [CurseForge App](install-instructions/curseforge-app.md)
   * [Modrinth App](install-instructions/modrinth-app.md)
