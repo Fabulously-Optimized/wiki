@@ -4,7 +4,9 @@ icon: list-ul
 
 # Mods
 
-Here you can find the mod list table between the currently supported Minecraft versions (may not be accurate for alphas and betas). Some mods have been obsoleted or superseded by better alternatives in the newer versions - [see the changelog for full info](https://download.fo/changelog). You can also find the version-specific mod list by clicking on the version on CurseForge or Modrinth.
+This table shows the mods included in the latest stable versions of Fabulously Optimized.
+
+You can find the version-specific mod list on [CurseForge](https://download.fo/curseforge) and [Modrinth](https://download.fo/curseforge). You can find obsolete or superseded mods in the [changelog](https://download.fo/changelog).
 
 {% tabs %}
 {% tab title="16 (26.4.1)" %}
@@ -67,7 +69,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [More Chat History](https://www.curseforge.com/minecraft/mc-mods/more-chat-history) | [JackFred2](https://www.curseforge.com/members/JackFred2) | Increases chat history limit |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -141,7 +143,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [More Chat History](https://www.curseforge.com/minecraft/mc-mods/more-chat-history) | [JackFred2](https://www.curseforge.com/members/JackFred2) | Increases chat history limit |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -216,7 +218,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -291,7 +293,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -365,7 +367,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -435,7 +437,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -504,7 +506,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -574,7 +576,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -645,7 +647,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -719,7 +721,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -789,7 +791,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -862,7 +864,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -935,7 +937,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -1006,7 +1008,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom) | [alexander9892](https://www.curseforge.com/members/alexander9892) | Adds a scrollable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -1072,7 +1074,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom) | [alexander9892](https://www.curseforge.com/members/alexander9892) | Adds a scrollable zoom feature |
 
-### Libraries
+### Libraries[^1]
 
 | Name | Author | Description |
 |---|---|---|
@@ -1085,3 +1087,5 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% endtabs %}
+
+[^1]: Mods that make other mods work. Hidden in game's modlist and should not be removed.
