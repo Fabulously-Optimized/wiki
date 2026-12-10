@@ -27,21 +27,13 @@ Mod [Iris](https://modrinth.com/mod/iris) is in the modpack to provide support f
 {% endtab %}
 {% endtabs %}
 
+{% hint style="success" %}
+Vulkan rendering engine is supported with shaders as of modpack version 16.x.x/Minecraft 26.4.
+{% endhint %}
+
 {% hint style="info" %}
 Looking for OptiFine's internal shaders? \
 Try [internal-shaders](https://modrinth.com/shader/internal-shaders) (shader), [Simply No Shading](https://modrinth.com/mod/simply-no-shading) (mod) or [Flat Lighting](https://modrinth.com/mod/flat-lighting) (mod).
-{% endhint %}
-{% endtab %}
-
-{% tab title="Vulkan/Aperture" %}
-You may have noticed that Iris shaders do not work when using the [Vulkan rendering engine](https://www.minecraft.net/en-us/article/another-step-towards-vibrant-visuals-for-java-edition). This is known and expected, as these shaders are built for the older format, OpenGL.
-
-Therefore, a successor to Iris is being built by the same developers, called [Aperture](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/1122). This is expected to be more performant and supported by the same shader projects you already know from Iris.
-
-Currently, it is unknown when Aperture is ready for use. The modpack will likely include it once OpenGL is actually deprecated by Mojang.
-
-{% hint style="warning" %}
-There are also other mods available now that claim to provide shaders in Vulkan. These have limited selection, limited functionality and will not be supported by this modpack.
 {% endhint %}
 {% endtab %}
 
