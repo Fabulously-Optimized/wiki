@@ -7,7 +7,7 @@ icon: list-ul
 Here you can find the mod list table between the currently supported Minecraft versions (may not be accurate for alphas and betas). Some mods have been obsoleted or superseded by better alternatives in the newer versions - [see the changelog for full info](https://download.fo/changelog). You can also find the version-specific mod list by clicking on the version on CurseForge or Modrinth.
 
 {% tabs %}
-{% tab title="16" %}
+{% tab title="16 (26.4.1)" %}
 ## Minecraft 26.4.1
 ### Smooth
 
@@ -81,7 +81,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="15" %}
+{% tab title="15 (26.3)" %}
 ## Minecraft 26.3
 ### Smooth
 
@@ -155,7 +155,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="14" %}
+{% tab title="14 (26.2)" %}
 ## Minecraft 26.2
 ### Smooth
 
@@ -230,7 +230,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="13" %}
+{% tab title="13 (26.1.2)" %}
 ## Minecraft 26.1.2
 ### Smooth
 
@@ -304,7 +304,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="12" %}
+{% tab title="12 (1.21.11)" %}
 ## Minecraft 1.21.11
 ### Smooth
 
@@ -378,7 +378,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="11" %}
+{% tab title="11 (1.21.10)" %}
 ## Minecraft 1.21.10
 ### Smooth
 
@@ -448,7 +448,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="10" %}
+{% tab title="10 (1.21.8)" %}
 ## Minecraft 1.21.8
 ### Smooth
 
@@ -517,7 +517,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="9" %}
+{% tab title="9 (1.21.5)" %}
 ## Minecraft 1.21.5
 ### Smooth
 
@@ -587,7 +587,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="8" %}
+{% tab title="8 (1.21.4)" %}
 ## Minecraft 1.21.4
 ### Smooth
 
@@ -658,7 +658,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="6" %}
+{% tab title="6 (1.21.1)" %}
 ## Minecraft 1.21.1
 ### Smooth
 
@@ -731,7 +731,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="5" %}
+{% tab title="5 (1.20.6)" %}
 ## Minecraft 1.20.6
 ### Smooth
 
@@ -802,7 +802,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="4" %}
+{% tab title="4 (1.19.4)" %}
 ## Minecraft 1.19.4
 ### Smooth
 
@@ -876,7 +876,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [YetAnotherConfigLib](https://www.curseforge.com/minecraft/mc-mods/yacl) | [XanderIsDev](https://www.curseforge.com/members/xanderisdev) | Makes some mods' config work |
 
 {% endtab %}
-{% tab title="3" %}
+{% tab title="3 (1.18.2)" %}
 ## Minecraft 1.18.2
 ### Smooth
 
@@ -948,7 +948,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [MidnightLib](https://www.curseforge.com/minecraft/mc-mods/midnightlib) | [TeamMidnightDust](https://www.curseforge.com/members/TeamMidnightDust) | Makes some mods work |
 
 {% endtab %}
-{% tab title="2" %}
+{% tab title="2 (1.17.1)" %}
 ## Minecraft 1.17.1
 ### Smooth
 
@@ -1020,7 +1020,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Indium](https://www.curseforge.com/minecraft/mc-mods/indium) | [comp500](https://www.curseforge.com/members/comp500) | Adds support for the Rendering API (more parity mods) |
 
 {% endtab %}
-{% tab title="1" %}
+{% tab title="1 (1.16.5)" %}
 ## Minecraft 1.16.5
 ### Smooth
 
