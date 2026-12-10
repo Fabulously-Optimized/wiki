@@ -8,7 +8,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% tabs %}
 {% tab title="16.x.x" %}
-**Smooth**
+# Minecraft 26.4.1
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -25,7 +26,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -50,7 +51,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [Sodium Shadowy Path Blocks](https://www.curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) | [Rynnavinx](https://www.curseforge.com/members/rynnavinx/projects) | Makes dirt paths look like vanilla |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -66,7 +67,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [More Chat History](https://www.curseforge.com/minecraft/mc-mods/more-chat-history) | [JackFred2](https://www.curseforge.com/members/JackFred2) | Increases chat history limit |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -81,7 +82,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="15.x.x" %}
-**Smooth**
+# Minecraft 26.3
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -98,7 +100,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -123,7 +125,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [Sodium Shadowy Path Blocks](https://www.curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) | [Rynnavinx](https://www.curseforge.com/members/rynnavinx/projects) | Makes dirt paths look like vanilla |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -139,7 +141,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [More Chat History](https://www.curseforge.com/minecraft/mc-mods/more-chat-history) | [JackFred2](https://www.curseforge.com/members/JackFred2) | Increases chat history limit |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -154,7 +156,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="14.x.x" %}
-**Smooth**
+# Minecraft 26.2
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -171,7 +174,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -196,7 +199,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [Sodium Shadowy Path Blocks](https://www.curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) | [Rynnavinx](https://www.curseforge.com/members/rynnavinx/projects) | Makes dirt paths look like vanilla |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -213,7 +216,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -228,7 +231,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="13.x.x" %}
-**Smooth**
+# Minecraft 26.1.2
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -245,7 +249,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -270,7 +274,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [Sodium Shadowy Path Blocks](https://www.curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) | [Rynnavinx](https://www.curseforge.com/members/rynnavinx/projects) | Makes dirt paths look like vanilla |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -287,7 +291,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -301,7 +305,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="12.x.x" %}
-**Smooth**
+# Minecraft 1.21.11
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -318,7 +323,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -343,7 +348,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [Sodium Shadowy Path Blocks](https://www.curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) | [Rynnavinx](https://www.curseforge.com/members/rynnavinx/projects) | Makes dirt paths look like vanilla |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -360,7 +365,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -374,7 +379,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="11.x.x" %}
-**Smooth**
+# Minecraft 1.21.10
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -388,7 +394,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -412,7 +418,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [Sodium Shadowy Path Blocks](https://www.curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) | [Rynnavinx](https://www.curseforge.com/members/rynnavinx/projects) | Makes dirt paths look like vanilla |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -429,7 +435,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) | [Aizistral](https://www.curseforge.com/members/aizistral) | Provides consistent chat status indicators and visual options |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -443,7 +449,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="10.x.x" %}
-**Smooth**
+# Minecraft 1.21.8
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -457,7 +464,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -480,7 +487,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Makes Sodium's settings vertical, centered and scrollable |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -497,7 +504,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -511,7 +518,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="9.x.x" %}
-**Smooth**
+# Minecraft 1.21.5
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -525,7 +533,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -549,7 +557,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Makes Sodium's settings vertical, centered and scrollable |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -566,7 +574,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -580,7 +588,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="8.x.x" %}
-**Smooth**
+# Minecraft 1.21.4
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -596,7 +605,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -619,7 +628,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Makes Sodium's settings vertical, centered and scrollable |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -636,7 +645,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -650,7 +659,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="6.x.x" %}
-**Smooth**
+# Minecraft 1.21.1
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -666,7 +676,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -691,7 +701,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Makes Sodium's settings vertical, centered and scrollable |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -709,7 +719,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -722,7 +732,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="5.x.x" %}
-**Smooth**
+# Minecraft 1.20.6
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -738,7 +749,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Remove Reloading Screen](https://www.curseforge.com/minecraft/mc-mods/rrls) | [dimadencep](https://www.curseforge.com/members/dimadencep/) | Makes resource packs load in the background |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -760,7 +771,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Makes Sodium's settings vertical, centered and scrollable |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -778,7 +789,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -792,7 +803,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="4.x.x" %}
-**Smooth**
+# Minecraft 1.19.4
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -809,7 +821,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 | [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight) | [Spottedstar](https://www.curseforge.com/members/Spottedstar) | Optimizes light rendering |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -832,7 +844,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Reese's Sodium Options](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Makes Sodium's settings vertical, centered and scrollable |
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -850,7 +862,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -865,7 +877,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="3.x.x" %}
-**Smooth**
+# Minecraft 1.18.2
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -881,7 +894,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 | [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight) | [Spottedstar](https://www.curseforge.com/members/Spottedstar) | Optimizes light rendering |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -906,7 +919,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [ToolTipFix](https://www.curseforge.com/minecraft/mc-mods/tooltipfix) | [Kyrptonaught](https://www.curseforge.com/members/Kyrptonaught) | Ensures all possible tooltips fit to screen |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -922,7 +935,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [Zoomify](https://www.curseforge.com/minecraft/mc-mods/zoomify) | [isXander](https://www.curseforge.com/members/xanderisdev) | Adds a scrollable and customizable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -936,7 +949,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="2.x.x" %}
-**Smooth**
+# Minecraft 1.17.1
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -953,7 +967,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Smooth Boot](https://www.curseforge.com/minecraft/mc-mods/smooth-boot) | [UltimateBoomer](https://www.curseforge.com/members/UltimateBoomer) | Improves the overall responsiveness of the game (less likely to freeze) |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -977,7 +991,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [ToolTipFix](https://www.curseforge.com/minecraft/mc-mods/tooltipfix) | [Kyrptonaught](https://www.curseforge.com/members/Kyrptonaught) | Ensures all possible tooltips fit to screen |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -992,7 +1006,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom) | [alexander9892](https://www.curseforge.com/members/alexander9892) | Adds a scrollable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
@@ -1007,7 +1021,8 @@ Here you can find the mod list table between the currently supported Minecraft v
 
 {% endtab %}
 {% tab title="1.x.x" %}
-**Smooth**
+# Minecraft 1.16.5
+## Smooth
 
 | Name | Author | Description |
 |---|---|---|
@@ -1024,7 +1039,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Smooth Boot](https://www.curseforge.com/minecraft/mc-mods/smooth-boot) | [UltimateBoomer](https://www.curseforge.com/members/UltimateBoomer) | Improves the overall responsiveness of the game (less likely to freeze) |
 | [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium) | [CaffeineMC](https://www.curseforge.com/members/jellysquid3_) | Optimizes general rendering to improve FPS, adds some graphics options |
 
-**Pretty**
+## Pretty
 
 | Name | Author | Description |
 |---|---|---|
@@ -1045,7 +1060,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra) | [FlashyReese](https://www.curseforge.com/members/FlashyReese) | Adds many OptiFine-like graphics toggles: animations, particles, weather, FPS indicator and more |
 | [ToolTipFix](https://www.curseforge.com/minecraft/mc-mods/tooltipfix) | [Kyrptonaught](https://www.curseforge.com/members/Kyrptonaught) | Ensures all possible tooltips fit to screen |
 
-**Functional**
+## Functional
 
 | Name | Author | Description |
 |---|---|---|
@@ -1057,7 +1072,7 @@ Here you can find the mod list table between the currently supported Minecraft v
 | [Your Options Shall Be Respected](https://www.curseforge.com/minecraft/mc-mods/yosbr) | [shedaniel](https://www.curseforge.com/members/shedaniel) | Keeps your settings when updating the modpack |
 | [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom) | [alexander9892](https://www.curseforge.com/members/alexander9892) | Adds a scrollable zoom feature |
 
-**Libraries**
+## Libraries
 
 | Name | Author | Description |
 |---|---|---|
