@@ -9,8 +9,8 @@ This table shows the mods included in the latest stable versions of Fabulously O
 You can find the version-specific mod list on [CurseForge](https://download.fo/curseforge) and [Modrinth](https://download.fo/curseforge). You can find obsolete or superseded mods in the [changelog](https://download.fo/changelog).
 
 {% tabs %}
-{% tab title="16 (26.4.1)" %}
-## Minecraft 26.4.1
+{% tab title="16 (26.4)" %}
+## Minecraft 26.4
 ### Smooth
 
 | Name | Author | Description |
