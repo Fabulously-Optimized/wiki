@@ -6,7 +6,7 @@ icon: list-ul
 
 This table shows the mods included in the latest stable versions of Fabulously Optimized.
 
-You can find the version-specific mod list on [CurseForge](https://download.fo/curseforge) and [Modrinth](https://download.fo/curseforge). You can find obsolete or superseded mods in the [changelog](https://download.fo/changelog).
+You can find the version-specific mod list on [CurseForge](https://download.fo/curseforge) and [Modrinth](https://download.fo/modrinth). You can find obsolete or superseded mods in the [changelog](https://download.fo/changelog).
 
 {% tabs %}
 {% tab title="16 (26.4)" %}
