@@ -7,8 +7,7 @@ Consider [using Prism Launcher](prism-launcher.md) instead, as it has a similar 
 {% tabs %}
 {% tab title="Default" %}
 
-1. Download, install and launch [MultiMC](https://multimc.org) and Java
-   * [Java 25](https://download.fo/java25) for Minecraft 26.x or [Java 21](https://download.fo/java21) for Minecraft 1.21.x
+1. Download, install and launch [MultiMC](https://multimc.org) and [Java](https://download.fo/java25)
 2. Click `Add Instance`
 3. Select `Modrinth` tab from the left
 4. Select "Fabulously Optimized"
@@ -21,8 +20,7 @@ Consider [using Prism Launcher](prism-launcher.md) instead, as it has a similar 
 
 {% tab title="Auto-update" %}
 
-1. Download, install and launch [MultiMC](https://multimc.org) and Java
-   * [Java 25](https://download.fo/java25) for Minecraft 26.x or [Java 21](https://download.fo/java21) for Minecraft 1.21.x
+1. Download, install and launch [MultiMC](https://multimc.org) and [Java](https://download.fo/java25)
 2. Download the pack for your preferred Minecraft version: 
 
 <a class="button secondary" href="https://github.com/Fabulously-Optimized/fabulously-optimized/releases/download/v16.0.0-alpha.3/Fabulously.Optimized.MC.26.4.auto-update.zip">26.4</a>
