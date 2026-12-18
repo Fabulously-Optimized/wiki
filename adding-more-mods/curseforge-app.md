@@ -4,12 +4,13 @@
 {% tab title="On the app" %}
 
 1. Open CurseForge App
-2. Go to `My Modpacks`, click on Fabulously Optimized
-3. Click `⫶` (three dots) → `Profile Options`
-4. Check "Allow content management for this profile", click `Done`
-5. Click `🧩` (puzzle icon)
-6. Choose any mod you want and click `Install`
-7. Run the game by clicking `Play`. You should now have the new mod(s) installed!
+2. Go to the `||\` "My Library" tab
+3. Click on Fabulously Optimized
+4. Click `⫶` (three dots) → `Profile Options`
+5. Check "Allow content management for this profile", click `Done`
+6. Click `🧩` (puzzle icon)
+7. Choose any mod you want and click `Install`
+8. Run the game by clicking `Play`. You should now have the new mod(s) installed!
 
 {% endtab %}
 
