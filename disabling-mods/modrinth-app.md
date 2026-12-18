@@ -6,7 +6,7 @@
 1. Open Modrinth App
 2. Open `|||\` "Library"
 3. Click on Fabulously Optimized
-4. Find the mod you need, toggle the knob.
+4. Find the mod you need, toggle the knob `──●`.
 
 {% endtab %}
 
@@ -16,7 +16,7 @@
 2. Open `|||\` "Library"
 3. Click on Fabulously Optimized
 4. Click `👁️ View content`
-5. Find the mod you need, toggle the knob.
+5. Find the mod you need, toggle the knob `──●`.
 
 {% hint style="warning" %}
 Don't disable anything that says "API", because other mods need those to work.
