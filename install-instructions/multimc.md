@@ -23,7 +23,7 @@ Consider [using Prism Launcher](prism-launcher.md) instead, as it has a similar 
 1. Download, install and launch [MultiMC](https://multimc.org) and [Java](https://download.fo/java25)
 2. Download the pack for your preferred Minecraft version: 
 
-<a class="button secondary" href="https://github.com/Fabulously-Optimized/fabulously-optimized/releases/download/v16.0.0-alpha.3/Fabulously.Optimized.MC.26.4.auto-update.zip">26.4</a>
+<a class="button secondary" href="https://github.com/Fabulously-Optimized/fabulously-optimized/releases/download/v16.1.0-alpha.1/Fabulously.Optimized.MC.26.4.1.auto-update.zip">26.4.1</a>
 <a class="button secondary" href="https://github.com/Fabulously-Optimized/fabulously-optimized/releases/download/v15.0.0-beta.6/Fabulously.Optimized.MC.26.3.auto-update.zip">26.3</a>
 <a class="button primary" href="https://github.com/Fabulously-Optimized/fabulously-optimized/releases/download/v14.0.0/Fabulously.Optimized.MC.26.2.auto-update.zip">26.2</a>
 <a class="button secondary" href="https://github.com/Fabulously-Optimized/fabulously-optimized/releases/download/v13.2.0-alpha.3/Fabulously.Optimized.MC.26.1.2.auto-update.zip">26.1.2</a>
