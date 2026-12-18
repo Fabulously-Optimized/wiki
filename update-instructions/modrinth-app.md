@@ -3,7 +3,7 @@
 {% tabs %}
 {% tab title="Within the same Minecraft version" %}
 
-1. Go to `|||\` "Library"
+1. Go to the `|||\` "Library" tab
 2. Select existing Fabulously Optimized instance
 3. Click `⤓ Update` on top right (next to `ஃ Content`)
    * Cannot see it? Click `⇆ Switch version` instead.
@@ -15,7 +15,7 @@
 
 {% tab title="To a newer Minecraft version" %}
 
-1. Go to `|||\` "Library"
+1. Go to the `|||\` "Library" tab
 2. Select existing Fabulously Optimized instance
 3. Click `⚙️` on top right (next to `ஃ Content`)
 4. Click `⇆ Change version` below Installed modpack
