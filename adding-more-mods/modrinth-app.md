@@ -4,7 +4,7 @@
 {% tab title="On the app" %}
 
 1. Open Modrinth App
-2. Open `|||\` "Library"
+2. Go to the `|||\` "Library" tab
 3. Click on Fabulously Optimized
 4. Click `🧭 Browse content`
    * If you have not added any mods, the button will be at the bottom center, otherwise right below the header
