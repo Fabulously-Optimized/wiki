@@ -6,8 +6,8 @@
 4. Click on the version dropdown
 5. Select the version that matches your current or has a newer Minecraft version
 5. Click `Update pack`. Modpack will now update.
-   * If a prompt is asking to change the instance name, click `Yes`
-6. Run it and check the version difference in the bottom right corner.
+6. Click `Yes` in the prompt
+7. Run it and check the version difference in the bottom right corner.
 
 {% hint style="warning" %}
 Never downgrade to an older version, this could corrupt your worlds and settings!
