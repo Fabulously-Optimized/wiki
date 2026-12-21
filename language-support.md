@@ -62,6 +62,7 @@ Here are the steps:
    * Yellow rank requirement is translating any file to 100%; it also gives you access to some hidden channels ;)
 4. As a proofreader, read over every string, [test MMH in-game](language-support.md#testing-tutorial) and approve ✔️ everything that looks correct. **Any file must be 100% approved before it gets pushed to FO.**
    * For example, if you fully translate two files but fully approve one, then only the fully approved file will be published at the moment.
+   * If your language has dialects, like Spanish, then approving the main language file will use it in dialects until dialect-specific translations are approved.
 5. Wait for the next release of FO to see your translations live!
 6. You'll get an email and/or Discord notification when there are new phrases to translate. Then just repeat from step 3!
 
