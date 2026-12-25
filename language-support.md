@@ -34,7 +34,7 @@ This is a _pack of mods_, so if you want to translate the pack, start by transla
 List of mods that contribute the most viewed phrases in the modpack, click to get to their English language file/translation platform. Links with \*️⃣ use a translation platform similar to the modpack itself, and are hence easier to translate and collaborate in.
 
 * [Mod Menu](https://github.com/TerraformersMC/ModMenu/blob/26.3/src/main/resources/assets/modmenu/lang/en_us.json) (and [Mod Menu Helper](language-support.md#mod-menu-helper))
-* [Sodium](language-support.md#sodium) (unofficial translations, bundled in FO) \*️⃣
+* [Sodium](language-support.md#sodium) (unofficial translations, bundled in the modpack) \*️⃣
   * [Better Block Entities](https://github.com/EdeenMC/betterblockentities/blob/main/common/src/main/resources/assets/betterblockentities/lang/en_us.json)
   * [BetterGrassify](https://crowdin.com/project/bettergrassify/) \*️⃣
   * [Continuity](https://github.com/PepperCode1/Continuity/blob/1.20.1/dev/src/main/resources/assets/continuity/lang/en_us.json)
@@ -60,10 +60,10 @@ Here are the steps:
    * File-specific tips and requirements [are listed below](language-support.md#mod-menu-helper)
 3. [Join our Discord](https://fabulously-optimized.github.io/discord) for a yellow rank and a possibility to become a proofreader in your language.
    * Yellow rank requirement is translating any file to 100%; it also gives you access to some hidden channels ;)
-4. As a proofreader, read over every string, [test MMH in-game](language-support.md#testing-tutorial) and approve ✔️ everything that looks correct. **Any file must be 100% approved before it gets pushed to FO.**
+4. As a proofreader, read over every string, [test MMH in-game](language-support.md#testing-tutorial) and approve ✔️ everything that looks correct. **Any file must be 100% approved before it gets pushed to Fabulously Optimized.**
    * For example, if you fully translate two files but fully approve one, then only the fully approved file will be published at the moment.
    * If your language has dialects, like Spanish, then approving the main language file will use it in dialects until dialect-specific translations are approved.
-5. Wait for the next release of FO to see your translations live!
+5. Wait for the next release of the modpack to see your translations live!
 6. You'll get an email and/or Discord notification when there are new phrases to translate. Then just repeat from step 3!
 
 ### Mod Menu Helper
