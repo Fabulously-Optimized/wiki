@@ -188,6 +188,10 @@ Testing is currently not easy and therefore not expected. Check the translation 
 * Translations do not require approval to be published, however proofreading would still be preferred to ensure quality.
    * You are more likely to be accepted as a proofreader if you have previous translation work on this modpack or other Minecraft-related projects.
 
+#### Testing tutorial
+
+[Tutorial draft can be found here](https://github.com/Madis0/sodium-fabric-translations/pull/239/changes).
+
 ### Fast Better Grass
 
 Resource pack ["Fast Better Grass"](https://www.curseforge.com/minecraft/texture-packs/fast-better-grass) imitates the OptiFine's Better Grass' "fast mode". 
