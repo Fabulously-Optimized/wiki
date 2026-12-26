@@ -95,7 +95,7 @@ Bundled resource pack "Mod Menu Helper" shortly describes each mod's purpose and
    * On macOS, activate the `ModMenuHelper` (without .zip) resource pack first.
 8. Go back to the game, `Done` → `Done`
 9. Play any world or server
-10. Hold down `F3` and press `T` to reload resource pack contents
+10. Hold down `F3` and press `T` to reload resource pack contents. Check that the description fits.
 11. Press `Esc` → `Mods`. Look around and make sure everything fits.
     * Use maximized window or fullscreen, Full HD (1920×1080) screen, GUI scale 3, default font.
     * It is likely that not all translated mod descriptions are available on the same version of the modpack - just test the ones you can see on the latest stable version.
@@ -124,10 +124,16 @@ Length is usually not an issue, so testing is expected only for the resource pac
    * On macOS, opening the ZIP will create a new folder, so open that one.
 7. Drag the file you downloaded into the archive
    * On macOS, activate the `ChatReportingHelper` (without .zip) resource pack.
-8. Hold down `F3` and press `T` to reload resource pack contents
-9. Press `Esc` → `Mods`. Look around and make sure everything fits.
+8. Hold down `F3` and press `T` to reload resource pack contents. Check that the description fits.
     * Use maximized window or fullscreen, Full HD (1920×1080) screen, GUI scale 3, default font.
-10. If not everything fits yet, change the translation on Crowdin and repeat from step 3.
+9. Click `Done` → `Done`. Join any world.
+    * If singleplayer, then open to LAN.
+10. Check that the tooltips on system messages (left edge of chat) show correct text.
+11. Open `Esc` → `Other players`
+12. Click on any player.
+13. Verify that reporting-related messages look correct.
+    * Do not send any reports for testing!
+14. If not, change the translation on Crowdin and repeat from step 3.
 
 ### Crash Assistant
 
