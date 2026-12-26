@@ -1,7 +1,3 @@
----
-icon: download
----
-
 # Installer
 
 It is possible to translate most messages on [the installer](https://download.fo/vanilla/), except for some internal errors.

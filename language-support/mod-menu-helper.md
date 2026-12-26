@@ -1,7 +1,3 @@
----
-icon: list
----
-
 # Mod Menu Helper
 
 The bundled resource pack "Mod Menu Helper" describes each mod's purpose and available options in the Mods menu, along with some other modpack-specific phrasing changes.

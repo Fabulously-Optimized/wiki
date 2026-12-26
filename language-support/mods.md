@@ -1,7 +1,3 @@
----
-icon: puzzle-piece
----
-
 # Mods
 
 ## Generic translation instructions

@@ -1,7 +1,3 @@
----
-icon: message
----
-
 # Chat Reporting Helper
 
 Bundled resource pack ["Chat Reporting Helper"](https://www.curseforge.com/minecraft/texture-packs/chat-reporting-helper) simplifies vanilla phrases to make player reporting availability and interactions easier to understand.

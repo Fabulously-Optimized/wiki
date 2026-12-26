@@ -1,7 +1,3 @@
----
-icon: bolt
----
-
 # Sodium
 
 The modpack includes an [unofficial resource pack](https://github.com/Madis0/sodium-fabric-translations#unofficial-sodium-translations) that adds translations to Sodium. Managed by the creator of Fabulously Optimized and the creator of Sodium Extra, but is an independent project.

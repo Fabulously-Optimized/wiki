@@ -1,7 +1,3 @@
----
-icon: globe
----
-
 # Website
 
 [The modpack's website](https://download.fo/) is almost entirely localizable to your language.

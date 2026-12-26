@@ -1,7 +1,3 @@
----
-icon: language
----
-
 # Untranslated content
 
 ## Listing

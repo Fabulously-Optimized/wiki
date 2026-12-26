@@ -1,7 +1,3 @@
----
-icon: triangle-exclamation
----
-
 # Crash Assistant
 
 Mod Crash Assistant helps users understand how to get support after a crash. Fabulously Optimized includes a subset of changed strings and added scripts for clearer instructions.
