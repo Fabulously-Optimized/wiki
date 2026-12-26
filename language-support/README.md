@@ -38,13 +38,13 @@ List of mods that contribute the most viewed phrases in the modpack, click to ge
   * [Better Block Entities](https://github.com/EdeenMC/betterblockentities/blob/main/common/src/main/resources/assets/betterblockentities/lang/en_us.json)
   * [BetterGrassify](https://crowdin.com/project/bettergrassify/) \*️⃣
   * [Continuity](https://github.com/PepperCode1/Continuity/blob/1.20.1/dev/src/main/resources/assets/continuity/lang/en_us.json)
-  * [Iris Shaders](https://github.com/IrisShaders/Iris/blob/26.1/common/src/main/resources/assets/iris/lang/en_us.json)
-  * [LambDynamicLights](https://github.com/LambdAurora/LambDynamicLights/blob/26.2/src/main/resources/assets/lambdynlights/lang/en_us.json)
+  * [Iris Shaders](https://github.com/IrisShaders/Iris/blob/26.3-new/common/src/main/resources/assets/iris/lang/en_us.json)
+  * [LambDynamicLights](https://github.com/LambdAurora/LambDynamicLights/blob/26.4/src/main/resources/assets/lambdynlights/lang/en_us.json)
   * [MoreCulling](https://github.com/FxMorin/MoreCulling/blob/master/common/src/main/resources/assets/moreculling/lang/en_us.json)
   * [Sodium Extra](https://crowdin.com/project/sodium-extra) \*️⃣
-  * [Sodium Shadowy Path Blocks](https://github.com/Rynnavinx/sodium-shadowy-path-blocks/blob/7.x.x/common/src/main/resources/assets/sspb/lang/en_us.json)
-  * [Reese's Sodium Options](https://github.com/FlashyReese/reeses-sodium-options/blob/26.2/dev/common/src/main/resources/assets/reeses-sodium-options/lang/en_us.json)
-* [Controlify](https://github.com/isXander/Controlify/blob/multiversion/dev/src/main/resources/assets/controlify/lang/en_us.json)
+  * [Sodium Shadowy Path Blocks](https://github.com/Rynnavinx/sodium-shadowy-path-blocks/blob/8.x.x/common/src/main/resources/assets/sspb/lang/en_us.json)
+  * [Reese's Sodium Options](https://github.com/FlashyReese/reeses-sodium-options/blob/26.4/dev/common/src/main/resources/assets/reeses-sodium-options/lang/en_us.json)
+* [Controlify](https://github.com/isXander/Controlify/blob/main/src/main/resources/assets/controlify/lang/en_us.json)
 * [Fabric API/Installer](https://crowdin.com/project/fabricmc) \*️⃣
 
 ## Modpack
