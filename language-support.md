@@ -170,8 +170,11 @@ It is possible to translate most messages on [the installer](https://download.fo
 Resource pack ["Fast Better Grass"](https://www.curseforge.com/minecraft/texture-packs/fast-better-grass) imitates the OptiFine's Better Grass' "fast mode". 
 
 * The only string to translate is [the pack description](https://crowdin.com/editor/fabulously-optimized/259/?view=comfortable#10281). It is translated within [Mod Menu Helper](language-support.md#mod-menu-helper) to keep the original pack small and simple.
-  * [Use MMH's instructions](language-support.md#testing-tutorial) for testing.
-* As of Fabulously Optimized 8.0.0, this resource pack is not included in the modpack by default. It might be re-included in early alphas when the main mod is unavailable.
+* As of Fabulously Optimized 8.0.0, this resource pack is _not_ included in the modpack by default. It might be re-included in early alphas when the main mod is unavailable.
+
+#### Testing tutorial
+
+See [Mod Menu Helper's instructions](language-support.md#testing-tutorial)
 
 ### Listing
 
