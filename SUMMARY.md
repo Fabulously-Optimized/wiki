@@ -45,6 +45,7 @@
 * [Goals and principles](principles.md)
 * [Accessibility](accessibility.md)
 * [Language support](language-support/README.md)
+  * [Mods](language-support/mods.md)
   * [Mod Menu Helper](language-support/mod-menu-helper.md)
   * [Chat Reporting Helper](language-support/chat-reporting-helper.md)
   * [Crash Assistant](language-support/crash-assistant.md)
