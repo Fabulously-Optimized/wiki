@@ -11,7 +11,9 @@ The bundled resource pack "Mod Menu Helper" describes each mod's purpose and ava
 * Keep the paragraph sign (§), tools emoji (⚒️), arrows emoji (🔀) and line breaks as they are in the original.
 * [The Mod Menu Helper Size Checker](https://fabulously-optimized.github.io/Mod-Menu-Helper-Size-Checker/) can help estimate text size, but is not 100% accurate.
 
-{% hint style="info" %} It is also advised to [translate Mod Menu itself](https://github.com/TerraformersMC/ModMenu/blob/26.3/src/main/resources/assets/modmenu/lang/en_us.json). {% endhint %}
+{% hint style="info" %}
+It is also advised to [translate Mod Menu itself](https://github.com/TerraformersMC/ModMenu/blob/26.3/src/main/resources/assets/modmenu/lang/en_us.json).
+{% endhint %}
 
 ## Testing tutorial
 
