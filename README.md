@@ -16,7 +16,7 @@ Get a [🦸 Cape](free-cape.md) | [🌅 Shaders](getting-shaders.md) | [🖼️ 
 
 How is the pack built: [🔣 Goals and principles](principles.md) [(why use Fabric?)](principles.md#why-use-fabric) | [♿ Accessibility](accessibility.md) | [🔢 Version support](version-support.md) | [💡 Facts and trivia on FTB Wiki](https://ftb.fandom.com/wiki/Fabulously_Optimized)
 
-You can help by [❤️ Supporting the pack](https://download.fo/thanks) | [✍️ Translating to your language](language-support.md)
+You can help by [❤️ Supporting the pack](https://download.fo/thanks) | [✍️ Translating to your language](language-support/)
 
 Additional tips about [📈 Improving performance](improving-performance.md) | [🗄️ Server setup](server-setup.md)
 

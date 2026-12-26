@@ -17,7 +17,7 @@ Welcome to **Fabulously Optimized**! Here are some tips.
 🛜 Play with friends, anywhere - press **Open to Internet** in singleplayer\
 📸 Take 4K screenshots - press **F9**\
 🏴 Free custom capes - [https://download.fo/cape](free-cape.md)\
-🌐 Help translate the modpack - [https://download.fo/translate](language-support.md)\
+🌐 Help translate the modpack - [https://download.fo/translate](language-support/README.md)\
 ➕ Add extra mods - [https://download.fo/add](adding-more-mods/)\
 ❓ Problems or questions - [https://download.fo/wiki](./)
 
