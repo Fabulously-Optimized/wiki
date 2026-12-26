@@ -89,11 +89,11 @@ Bundled resource pack "Mod Menu Helper" shortly describes each mod's purpose and
    * Is the button grayed out? Make sure you're browsing "Mod Menu Helper", not "all strings".
 4. Run Fabulously Optimized
 5. Go to `Options...` → `Resource Packs...` → `Open Pack Folder`
-6. Open `Mod Menu Helper.zip` → `assets` → `fo` → `lang`
+6. Open `ModMenuHelper.zip` → `assets` → `fo` → `lang`
    * On macOS, opening the ZIP will create a new folder, so open that one.
 7. Drag the file you downloaded into the archive
+   * On macOS, activate the `ModMenuHelper` (without .zip) resource pack first.
 8. Go back to the game, `Done` → `Done`
-   * On macOS, activate the `Mod Menu Helper` (without .zip) resource pack first.
 9. Play any world or server
 10. Hold down `F3` and press `T` to reload resource pack contents
 11. Press `Esc` → `Mods`. Look around and make sure everything fits.
@@ -112,7 +112,22 @@ Bundled resource pack ["Chat Reporting Helper"](https://www.curseforge.com/minec
 
 #### Testing tutorial
 
-Length is usually not an issue, so testing is expected only for the resource pack description - see [Mod Menu Helper's instructions](language-support.md#testing-tutorial).
+Length is usually not an issue, so testing is expected only for the resource pack description. 
+
+1. Select your language on Crowdin
+2. Select `Chat Reporting Helper`
+3. Click `≡` on the left, then `Download`. You'll get a file in the format _language\_code.json_.
+   * Is the button grayed out? Make sure you're browsing "Chat Reporting Helper", not "all strings".
+4. Run Fabulously Optimized
+5. Go to `Options...` → `Resource Packs...` → `Open Pack Folder`
+6. Open `ChatReportingHelper.zip` → `assets` → `fo` → `lang`
+   * On macOS, opening the ZIP will create a new folder, so open that one.
+7. Drag the file you downloaded into the archive
+   * On macOS, activate the `ChatReportingHelper` (without .zip) resource pack.
+8. Hold down `F3` and press `T` to reload resource pack contents
+9. Press `Esc` → `Mods`. Look around and make sure everything fits.
+    * Use maximized window or fullscreen, Full HD (1920×1080) screen, GUI scale 3, default font.
+10. If not everything fits yet, change the translation on Crowdin and repeat from step 3.
 
 ### Crash Assistant
 
