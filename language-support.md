@@ -106,19 +106,23 @@ Bundled resource pack "Mod Menu Helper" shortly describes each mod's purpose and
 
 Bundled resource pack ["Chat Reporting Helper"](https://www.curseforge.com/minecraft/texture-packs/chat-reporting-helper) simplifies some vanilla phrases to make chat reporting availability and interactions easier to understand.
 
-* In-game testing is needed only for the resource pack description - [use MMH's instructions](language-support.md#testing-tutorial).
 * Some phrases refer to similar vanilla phrases - please translate them similar to the original. Read the phrase descriptions for instructions.
   * You can use [Minecraft's Crowdin page](https://crowdin.com/project/minecraft/) or [unofficial Minecraft asset explorer](https://mcasset.cloud/26.4.1/assets/minecraft/lang) to find translations for your language
 * Untranslated languages use the original phrases instead of Chat Reporting Helper's, so your translation helps improve the consistency by a lot!
+
+#### Testing tutorial
+
+Length is usually not an issue, so testing is expected only for the resource pack description - see [Mod Menu Helper's instructions](language-support.md#testing-tutorial).
 
 ### Crash Assistant
 
 Mod Crash Assistant helps users understand how to get support after a crash. Fabulously Optimized includes a subset of changed strings and added scripts for clearer instructions.
 
-* Length is usually not an issue, so testing is optional.
-* It is also advised to [translate Crash Assistant itself](https://github.com/KostromDan/Crash-Assistant/blob/app-common-config/common_config/src/main/resources/crash_assistant_localization/en_us.json).
+It is also advised to [translate Crash Assistant itself](https://github.com/KostromDan/Crash-Assistant/blob/app-common-config/common_config/src/main/resources/crash_assistant_localization/en_us.json).
 
 #### Testing tutorial
+
+Length is usually not an issue, so testing is optional.
 
 1. Select your language on Crowdin
 2. Select `Crash Assistant`
@@ -154,7 +158,11 @@ Mod Crash Assistant helps users understand how to get support after a crash. Fab
 It is possible to translate most messages on [the installer](https://download.fo/vanilla/), except for some very detailed errors.
 
 * The language of the installer is determined by the operating system, but changeable in the top left corner.
-* Translation testing is currently not easy and therefore not required, just check the context and ask questions if needed.
+* Translations are pushed infrequently due to technical constraints.
+
+### Testing tutorial
+
+Testing is currently not easy and therefore not expected. Check the translation context and ask questions as needed.
 
 ### Sodium
 
@@ -163,7 +171,7 @@ It is possible to translate most messages on [the installer](https://download.fo
 * [Translated on Crowdin](https://crowdin.com/project/sodium-fabric)
 * Translations are published every Saturday, so any Fabulously Optimized version to come after that will get it.
 * Translations do not require approval to be published, however proofreading would still be preferred to ensure quality.
-* You are more likely to be accepted as a proofreader if you have previous translation work on this modpack or other Minecraft-related projects.
+   * You are more likely to be accepted as a proofreader if you have previous translation work on this modpack or other Minecraft-related projects.
 
 ### Fast Better Grass
 
@@ -174,7 +182,7 @@ Resource pack ["Fast Better Grass"](https://www.curseforge.com/minecraft/texture
 
 #### Testing tutorial
 
-See [Mod Menu Helper's instructions](language-support.md#testing-tutorial)
+See [Mod Menu Helper's instructions](language-support.md#testing-tutorial).
 
 ### Listing
 
