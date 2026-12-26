@@ -19,4 +19,3 @@ Testing is not required, but recommended. Currently possible only for proofreade
 3. Scroll down to find a comment by the user `vercel`. Click `Visit Preview` on that comment.
 4. Ensure the site is in translated language and click around to see your translation as it would appear live.
 5. If needed, adjust your translation and repeat from step 2.
-

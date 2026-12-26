@@ -16,7 +16,7 @@ If you get confused about the interface, [have a look at their documentation](ht
 
 This is a _pack of mods_, so if you want to translate the pack, start by translating its mods.
 
-1. [Check out the list of mods](https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/INCLUDED-MODS.md#smooth) and click the name of the mod you want to translate
+1. [Check out the list of mods](included-mods.md) and click the name of the mod you want to translate
 2. On every page, find the Issues or Source link at the top
 3. Read the readme, wiki and/or issues to see if there is already a translation platform. If yes, go there.
 4. If not, go to Code tab and browse the folders in order: `src` → `main` → `resources` → `assets` → `(mod's name)` → `lang` → `en_us.json`
@@ -66,9 +66,9 @@ Here are the steps:
 5. Wait for the next release of the modpack to see your translations live!
 6. You'll get an email and/or Discord notification when there are new phrases to translate. Then just repeat from step 3!
 
-## Modpack components
+### Modpack components
 
-Fabulously Optimized also includes several modpack-specific resources that can be translated separately:
+These projects are included in the modpack:
 
 <table data-card-size="large" data-view="cards"><thead><tr><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td align="center"><strong>Mod Menu Helper</strong><br>Descriptions and options</td><td><a href="mod-menu-helper.md">mod-menu-helper.md</a></td></tr><tr><td align="center"><strong>Chat Reporting Helper</strong><br>Chat reporting phrases</td><td><a href="chat-reporting-helper.md">chat-reporting-helper.md</a></td></tr><tr><td align="center"><strong>Crash Assistant</strong><br>Post-crash support text</td><td><a href="crash-assistant.md">crash-assistant.md</a></td></tr><tr><td align="center"><strong>Website</strong><br>Localized content and previews</td><td><a href="website.md">website.md</a></td></tr><tr><td align="center"><strong>Installer</strong><br>Installer messages</td><td><a href="installer.md">installer.md</a></td></tr><tr><td align="center"><strong>Sodium</strong><br>Unofficial translations</td><td><a href="sodium.md">sodium.md</a></td></tr><tr><td align="center"><strong>Untranslated content</strong><br>Wiki and modpack listings</td><td><a href="untranslated-content.md">untranslated-content.md</a></td></tr></tbody></table>
 

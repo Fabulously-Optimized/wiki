@@ -4,11 +4,11 @@ icon: message
 
 # Chat Reporting Helper
 
-Bundled resource pack ["Chat Reporting Helper"](https://www.curseforge.com/minecraft/texture-packs/chat-reporting-helper) simplifies some vanilla phrases to make chat reporting availability and interactions easier to understand.
+Bundled resource pack ["Chat Reporting Helper"](https://www.curseforge.com/minecraft/texture-packs/chat-reporting-helper) simplifies vanilla phrases to make player reporting availability and interactions easier to understand.
 
-* Some phrases refer to similar vanilla phrases - please translate them similar to the original. Read the phrase descriptions for instructions.
+* Many phrases refer to the originals - please translate them similarly. Read the phrase descriptions for instructions.
   * You can use [Minecraft's Crowdin page](https://crowdin.com/project/minecraft/) or [unofficial Minecraft asset explorer](https://mcasset.cloud/26.4.1/assets/minecraft/lang) to find translations for your language
-* Untranslated languages use the original phrases instead of Chat Reporting Helper's, so your translation helps improve the consistency by a lot!
+* Untranslated strings use the original phrases instead of English ones, so your translation is greatly appreciated!
 
 ## Testing tutorial
 
@@ -34,4 +34,3 @@ Length is usually not an issue, so testing is expected only for the resource pac
 13. Verify that reporting-related messages look correct.
     * Do not send any reports for testing!
 14. If not, change the translation on Crowdin and repeat from step 3.
-

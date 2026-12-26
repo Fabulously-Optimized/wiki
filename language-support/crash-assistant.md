@@ -6,7 +6,7 @@ icon: triangle-exclamation
 
 Mod Crash Assistant helps users understand how to get support after a crash. Fabulously Optimized includes a subset of changed strings and added scripts for clearer instructions.
 
-It is also advised to [translate Crash Assistant itself](https://github.com/KostromDan/Crash-Assistant/blob/app-common-config/common_config/src/main/resources/crash_assistant_localization/en_us.json).
+{% hint style="info" %} It is also advised to [translate Crash Assistant itself](https://github.com/KostromDan/Crash-Assistant/blob/app-common-config/common_config/src/main/resources/crash_assistant_localization/en_us.json). {% endhint %}
 
 ## Testing tutorial
 
