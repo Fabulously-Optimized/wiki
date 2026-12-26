@@ -104,11 +104,11 @@ Bundled resource pack "Mod Menu Helper" shortly describes each mod's purpose and
 
 ### Chat Reporting Helper
 
-Bundled resource pack "Chat Reporting Helper" simplifies some vanilla phrases to make chat reporting availability and interactions easier to understand.
+Bundled resource pack ["Chat Reporting Helper"](https://www.curseforge.com/minecraft/texture-packs/chat-reporting-helper) simplifies some vanilla phrases to make chat reporting availability and interactions easier to understand.
 
 * In-game testing is needed only for the resource pack description - [use MMH's instructions](language-support.md#testing-tutorial).
 * Some phrases refer to similar vanilla phrases - please translate them similar to the original. Read the phrase descriptions for instructions.
-  * You can use [Minecraft's Crowdin page](https://crowdin.com/project/minecraft/) or [unofficial Minecraft asset explorer](https://mcasset.cloud/26.4-rc-1/assets/minecraft/lang) to find translations for your language
+  * You can use [Minecraft's Crowdin page](https://crowdin.com/project/minecraft/) or [unofficial Minecraft asset explorer](https://mcasset.cloud/26.4.1/assets/minecraft/lang) to find translations for your language
 * Untranslated languages use the original phrases instead of Chat Reporting Helper's, so your translation helps improve the consistency by a lot!
 
 ### Crash Assistant
@@ -134,7 +134,7 @@ Mod Crash Assistant helps users understand how to get support after a crash. Fab
 
 ### Website
 
-The modpack's website is almost entirely localizable to your language.
+[The modpack's website](https://download.fo/) is almost entirely localizable to your language.
 
 * Translation testing is not required, but recommended. Currently possible only for proofreaders, read below.
 * Keep the format as-is, e.g. if the original says `[Hello world][1]`, then you must only translate "Hello world" while keeping the square brackets as they are.
@@ -151,14 +151,14 @@ The modpack's website is almost entirely localizable to your language.
 
 ### Installer
 
-It is possible to translate most messages on the installer, except for some very detailed errors.
+It is possible to translate most messages on [the installer](https://download.fo/vanilla/), except for some very detailed errors.
 
 * The language of the installer is determined by the operating system, but changeable in the top left corner.
 * Translation testing is currently not easy and therefore not required, just check the context and ask questions if needed.
 
 ### Sodium
 
-Unofficial resource pack that adds translations to Sodium. Managed by the creator of Fabulously Optimized and the creator of Sodium Extra, but is an independent project.
+[Unofficial resource pack](https://github.com/Madis0/sodium-fabric-translations#unofficial-sodium-translations) that adds translations to Sodium. Managed by the creator of Fabulously Optimized and the creator of Sodium Extra, but is an independent project.
 
 * [Translated on Crowdin](https://crowdin.com/project/sodium-fabric)
 * Translations are published every Saturday, so any Fabulously Optimized version to come after that will get it.
@@ -167,15 +167,15 @@ Unofficial resource pack that adds translations to Sodium. Managed by the creato
 
 ### Fast Better Grass
 
-Resource pack "Fast Better Grass" imitates the OptiFine's Better Grass' "fast mode". As of version 8.0.0, this is no longer included by default, but might be re-included in later releases, especially early alphas.
+Resource pack ["Fast Better Grass"](https://www.curseforge.com/minecraft/texture-packs/fast-better-grass) imitates the OptiFine's Better Grass' "fast mode". As of version 8.0.0, this is no longer included in the modpack by default, but might be re-included in later releases, especially early alphas.
 
-* The only string to translate is the pack description. It is translated within [Mod Menu Helper](language-support.md#mod-menu-helper) to keep the original pack small and simple.
+* The only string to translate is [the pack description](https://crowdin.com/editor/fabulously-optimized/259/?view=comfortable#10281). It is translated within [Mod Menu Helper](language-support.md#mod-menu-helper) to keep the original pack small and simple.
   * [Use MMH's instructions](language-support.md#testing-tutorial) for testing.
 
 ### Listing
 
-The listing is currently not accepting translations due to technical limits, users are expected to visit the website for localized content. This may change in the future if a mod platform will support localized descriptions.
+The listing is currently not accepting translations due to technical limits, users are expected to visit the website for localized content. This may change in the future if one of the mod platforms will support localized descriptions.
 
 ### Wiki
 
-The wiki is currently not accepting translations because there are too many pages to translate and the translations get outdated very fast.
+The wiki is currently not accepting translations because there are too many pages to translate and the translations get outdated very fast. It is advised to [translate the website instead.](#website)
