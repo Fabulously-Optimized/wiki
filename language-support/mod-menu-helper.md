@@ -8,7 +8,7 @@ The bundled resource pack "Mod Menu Helper" describes each mod's purpose and ava
     * If you get any issues, press `Shift` + `P` within the video settings to get the vanilla video settings and revert your options.
     * The numbers after `@` may vary.
 * Feel free to rephrase the sentences to make them more understandable and/or shorter for your language. In the options row, list as many options as you can fit.
-* Keep the paragraph sign (§), tools emoji (⚒️), arrows emoji (🔀) and line breaks as they are in the original.
+* Keep the paragraph sign (§), tools emoji (⚒️) and line breaks as they are in the original.
 * [The Mod Menu Helper Size Checker](https://fabulously-optimized.github.io/Mod-Menu-Helper-Size-Checker/) can help estimate text size, but is not 100% accurate.
 
 {% hint style="info" %}
