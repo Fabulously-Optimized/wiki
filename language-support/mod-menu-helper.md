@@ -46,5 +46,5 @@ Resource pack ["Fast Better Grass"](https://www.curseforge.com/minecraft/texture
 
 ### Testing tutorial
 
-See [Mod Menu Helper's instructions](#testing-tutorial).
+See [Mod Menu Helper's instructions](#testing-tutorial). [Download the resource pack manually](https://www.curseforge.com/minecraft/texture-packs/fast-better-grass) if necessary.
 

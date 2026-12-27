@@ -1,6 +1,6 @@
-# Mods
+# Translating mods
 
-## Generic translation instructions
+## Generic instructions
 
 These instructions apply for most mods, but not all. Ask the developer of the mod if unsure.
 
@@ -22,7 +22,7 @@ These instructions apply for most mods, but not all. Ask the developer of the mo
 List of mods that contribute the most viewed phrases in the modpack, click to get to their English language file/translation platform. Links with \*️⃣ use a translation platform similar to the modpack itself, and are hence easier to translate and collaborate in.
 
 * [Mod Menu](https://github.com/TerraformersMC/ModMenu/blob/26.3/src/main/resources/assets/modmenu/lang/en_us.json) (and [Mod Menu Helper](mod-menu-helper.md))
-* [Sodium](sodium.md) (unofficial translations, bundled in the modpack) \*️⃣
+* [Sodium](sodium.md) (unofficial translations) \*️⃣
   * [Better Block Entities](https://github.com/EdeenMC/betterblockentities/blob/main/common/src/main/resources/assets/betterblockentities/lang/en_us.json)
   * [BetterGrassify](https://crowdin.com/project/bettergrassify/) \*️⃣
   * [Continuity](https://github.com/PepperCode1/Continuity/blob/1.20.1/dev/src/main/resources/assets/continuity/lang/en_us.json)
