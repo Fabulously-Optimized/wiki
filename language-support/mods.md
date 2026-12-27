@@ -8,6 +8,7 @@ These instructions apply for most mods, but not all. Ask the developer of the mo
 2. On every page, find the Issues or Source link at the top
 3. Read the readme, wiki and/or issues to see if there is already a translation platform. If yes, go there.
 4. If not, go to Code tab and browse the folders in order: `src` → `main` → `resources` → `assets` → `(mod's name)` → `lang` → `en_us.json`
+  * Some mods may support multiple mod loaders and therefore have different file structure. In that case just search for `en_us.json`.
 5. Open the file and copy its full text
 6. Go back to `lang` folder, click Add file → Create new file
 7. You'll fork the project and have a new file window open. Name the file in the format `locale_code.json`, such as `et_ee.json`. [In-game locale codes can be found here](https://minecraft.wiki/w/Language#Languages)
@@ -22,7 +23,7 @@ These instructions apply for most mods, but not all. Ask the developer of the mo
 List of mods that contribute the most viewed phrases in the modpack, click to get to their English language file/translation platform. Links with \*️⃣ use a translation platform similar to the modpack itself, and are hence easier to translate and collaborate in.
 
 * [Mod Menu](https://github.com/TerraformersMC/ModMenu/blob/26.3/src/main/resources/assets/modmenu/lang/en_us.json) (and [Mod Menu Helper](mod-menu-helper.md))
-* [Sodium](sodium.md) (unofficial translations) \*️⃣
+* [Sodium](sodium.md) (unofficial) \*️⃣
   * [Better Block Entities](https://github.com/EdeenMC/betterblockentities/blob/main/common/src/main/resources/assets/betterblockentities/lang/en_us.json)
   * [BetterGrassify](https://crowdin.com/project/bettergrassify/) \*️⃣
   * [Continuity](https://github.com/PepperCode1/Continuity/blob/1.20.1/dev/src/main/resources/assets/continuity/lang/en_us.json)

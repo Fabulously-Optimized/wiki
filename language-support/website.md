@@ -7,7 +7,7 @@
 
 ## Testing tutorial
 
-Testing is not required, but recommended. Currently possible only for proofreaders.
+Testing is not required, but recommended. Currently only possible for proofreaders.
 
 1. Translate and approve to 100% on Fabulously Optimized Crowdin's folder "Website"
 2. Go to [the website's GitHub and click on "New Crowdin updates" pull request](https://github.com/Fabulously-Optimized/fabulously-web/pulls?q=is%3Apr+is%3Aopen+New+Crowdin+updates)
