@@ -18,7 +18,7 @@ Fabulously Optimized enables relevant mod-provided resource packs and bundles so
 * [Chat Reporting Helper](https://www.curseforge.com/minecraft/texture-packs/chat-reporting-helper) - explains [chat reporting](https://minecraft.wiki/w/Social_interactions) in a clear way by simplifying vanilla tooltips and labels
 * [Translations for Sodium](https://www.curseforge.com/minecraft/texture-packs/translations-for-sodium) - adds unofficial translations for Sodium (video settings)
 
-The resource packs use minimal resources, [can be translated to your language](language-support.md) and they will work with other resource packs.
+The resource packs use minimal resources, [can be translated to your language](language-support/) and they will work with other resource packs.
 
 ## Options
 

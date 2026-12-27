@@ -10,7 +10,7 @@ Fabulously Optimized is designed to be accessible for everyone, and as such cont
   * Narrator can be enabled on that screen by pressing `Enter` and on any screen by holding `Ctrl` and pressing `B`.
   * Accessibility screen can be accessed there by pressing `Down arrow` and `Enter` or clicking the ![Accessibility](https://minecraft.wiki/images/AccessibilityButton.png) button in the main menu.
   * Languages screen can be accessed there by pressing `Down arrow`, `Down arrow` and `Enter` or clicking the ![Language](https://minecraft.wiki/images/LanguageButton.png) button in the main menu.
-* Users can search for and select [multiple languages](language-support.md)
+* Users can search for and select [multiple languages](language-support/)
   * User's native language is automatically applied (where supported)
   * Selecting multiple languages is useful for users who know several, and for languages with variants (like Spanish), to ensure mods are translated as much as possible
   * Items have the original names on their tooltips for command usage purposes
