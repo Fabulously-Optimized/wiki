@@ -4,7 +4,7 @@ The bundled resource pack "Mod Menu Helper" describes each mod's purpose and ava
 
 * Feel free to rephrase the sentences to make them more understandable and/or shorter for your language. In the options row, list as many options as you can fit.
 * Keep the paragraph sign (§), tools emoji (⚒️) and line breaks as they are in the original.
-* [The Mod Menu Helper Size Checker](https://fabulously-optimized.github.io/Mod-Menu-Helper-Size-Checker/) can help estimate text size, but does not replace manual testing.
+* Please test the phrase widths in-game with the testing tutorial below. [The Mod Menu Helper Size Checker](https://fabulously-optimized.github.io/Mod-Menu-Helper-Size-Checker/) can also help estimate, but does not replace manual testing.
 
 {% hint style="info" %}
 It is also advised to [translate Mod Menu itself](https://github.com/TerraformersMC/ModMenu/blob/26.3/src/main/resources/assets/modmenu/lang/en_us.json).
