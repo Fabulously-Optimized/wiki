@@ -1,6 +1,6 @@
 # Installer
 
-It is possible to translate most messages on [the installer](https://download.fo/vanilla/), except for some internal errors.
+Fabulously Optimized has an [automated installer](https://download.fo/vanilla/) for the Minecraft Launcher. It is possible to translate most messages, except for some internal errors.
 
 * The language of the installer is determined by the operating system, but changeable in the top left corner.
 * Translations are pushed infrequently due to technical constraints.
